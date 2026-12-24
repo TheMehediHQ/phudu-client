@@ -7,12 +7,13 @@ export default function DoctorCard({ doctor }) {
     : doctor.availability || 'Mon, Wed, Fri';
 
   return (
-    <div className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+    <div className="group bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-lg hover:border-blue-200 hover:-translate-y-0.5 transition duration-200 flex flex-col">
       <div className="aspect-[4/3] bg-slate-100 overflow-hidden">
         <img
           src={doctor.image || '/images/doctor-sample.png'}
           alt={doctor.name}
-          className="w-full h-full object-cover object-top"
+          loading="lazy"
+          className="w-full h-full object-cover object-top group-hover:scale-[1.03] transition duration-300"
           onError={(e) => {
             e.currentTarget.src = '/images/doctor-sample.png';
           }}

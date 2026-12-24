@@ -1,27 +1,74 @@
 [
   {
-    "date": "2025-04-05",
-    "question": "What is useState and how does it work in React?",
-    "answer": "useState is a Hook in React that allows you to add state to functional components. It returns a state variable and a function to update that variable. When the state changes, the component re-renders to reflect the new state."
+    "id": "preventive-health-checkups",
+    "category": "Preventive Care",
+    "date": "2026-12-18",
+    "readTime": "5 min read",
+    "author": "Dr. Imran Hossain",
+    "authorRole": "General Physician",
+    "title": "Annual Health Checkups: Essential Screenings You Shouldn't Skip",
+    "excerpt": "Early detection keeps long-term conditions manageable. Learn which routine blood tests and vital checks matter most in your 20s, 30s, and beyond.",
+    "content": "Many chronic conditions—including hypertension, diabetes, and high cholesterol—develop quietly without obvious symptoms. Scheduling a yearly preventive checkup allows your physician to spot subtle changes early, adjust lifestyle habits, and prevent avoidable complications. Start with baseline vitals (blood pressure, BMI, resting heart rate), a complete blood count (CBC), fasting lipid profile, HbA1c, and liver/kidney function panels. Adults over 40 or those with a family history of heart disease should also discuss an ECG or thyroid screening with their doctor.",
+    "tags": ["Checkups", "Prevention", "Wellness"]
   },
   {
-    "date": "2025-03-22",
-    "question": "What is the purpose of useEffect in React?",
-    "answer": "useEffect is a Hook that lets you perform side effects in function components, such as data fetching, subscriptions, or manually changing the DOM. It runs after the render and can be configured to run on specific state or prop changes."
+    "id": "heart-health-daily-habits",
+    "category": "Cardiology",
+    "date": "2026-12-12",
+    "readTime": "6 min read",
+    "author": "Dr. Rahim Uddin",
+    "authorRole": "Cardiologist",
+    "title": "7 Daily Habits That Meaningfully Lower Your Risk of Heart Disease",
+    "excerpt": "Small, consistent choices in nutrition, movement, and sleep protect your cardiovascular system far more effectively than short-term crash routines.",
+    "content": "Cardiovascular health is built over decades of everyday habits. Aim for at least 150 minutes of brisk walking or moderate aerobic exercise weekly, cut back on excess sodium and trans fats, and prioritize whole foods such as vegetables, lentils, oats, and omega-3-rich fish. Managing chronic stress and sleeping 7 to 8 hours each night help regulate blood pressure and inflammation. If you experience recurring chest tightness, unexplained shortness of breath, or frequent dizziness, book a cardiology consultation promptly rather than waiting.",
+    "tags": ["Heart Health", "Lifestyle", "Cardiology"]
   },
   {
-    "date": "2025-04-10",
-    "question": "What is a custom hook in React and when should you use one?",
-    "answer": "A custom hook is a reusable function that starts with 'use' and can call other hooks. You should use custom hooks to extract and reuse logic across multiple components, making your code cleaner and more maintainable."
+    "id": "prepare-for-doctor-visit",
+    "category": "Patient Guide",
+    "date": "2026-12-05",
+    "readTime": "4 min read",
+    "author": "Dr. Fahima Hasan",
+    "authorRole": "Orthopedic Surgeon",
+    "title": "How to Prepare for Your Specialist Consultation Like a Pro",
+    "excerpt": "A few minutes of preparation before your appointment ensures clearer diagnoses, better questions, and more value from your consultation time.",
+    "content": "To get the most out of your visit, write down your top three symptoms—including when they started, what triggers them, and what brings relief. Keep a current list of prescriptions, over-the-counter supplements, and known allergies on your phone. Bring recent lab reports or imaging scans so your doctor avoids repeating tests unnecessarily. Before leaving, confirm your treatment plan, expected recovery timeline, warning signs to watch for, and whether a follow-up visit is recommended.",
+    "tags": ["Appointments", "Patient Tips", "Checklist"]
   },
   {
-    "date": "2025-02-28",
-    "question": "Difference between controlled and uncontrolled components? Which one is better?",
-    "answer": "Controlled components are React components where form data is handled by state. Uncontrolled components store their own state internally using refs. Controlled components are generally better for managing complex forms as they give more control over the form state."
+    "id": "child-seasonal-flu-care",
+    "category": "Pediatrics",
+    "date": "2026-11-28",
+    "readTime": "5 min read",
+    "author": "Dr. Munni Akhter",
+    "authorRole": "Pediatrician",
+    "title": "Seasonal Fever & Flu in Children: Home Care vs. When to See a Doctor",
+    "excerpt": "Understand safe fever management at home, hydration tips, and the exact red-flag symptoms that mean your child needs prompt pediatric review.",
+    "content": "Most seasonal viral fevers in children improve within three to five days with rest, oral fluids, and doctor-approved dosing of acetaminophen. Dress your child in light cotton clothing and monitor how actively they drink fluids and respond during awake hours. Seek pediatric care urgently if a fever lasts beyond 72 hours, occurs in an infant under 3 months old, or is accompanied by labored breathing, persistent vomiting, unusual drowsiness, or signs of dehydration such as fewer wet diapers.",
+    "tags": ["Pediatrics", "Flu Season", "Child Care"]
   },
   {
-    "date": "2025-04-17",
-    "question": "Tell us something about useFormStatus() (explore and explain)",
-    "answer": "useFormStatus is a React hook available in React Server Components (like in Next.js App Router). It gives real-time status of form submissions such as pending, success, or error states. It's useful for managing UI feedback during asynchronous form submissions."
+    "id": "managing-work-stress-burnout",
+    "category": "Mental Health",
+    "date": "2026-11-19",
+    "readTime": "6 min read",
+    "author": "Dr. Juti Hassan",
+    "authorRole": "Psychiatrist",
+    "title": "Recognizing Burnout Early: Practical Strategies for Better Mental Health",
+    "excerpt": "Persistent fatigue, irritability, and poor focus aren't just 'a busy week.' Learn how to reset boundaries and know when professional support helps.",
+    "content": "Unlike temporary stress, burnout builds gradually until you feel emotionally drained, detached, and persistently unproductive. Protecting your mental well-being starts with structured recovery: set firm offline hours, break long screen sessions with short daylight walks, and keep regular meal and sleep schedules. Talking openly with a trusted friend or family member eases isolation, and consulting a psychiatrist or counselor is a practical, effective step whenever anxiety, low mood, or insomnia interferes with daily life for more than two weeks.",
+    "tags": ["Mental Health", "Stress", "Sleep"]
+  },
+  {
+    "id": "humidity-skincare-guide",
+    "category": "Dermatology",
+    "date": "2026-11-10",
+    "readTime": "4 min read",
+    "author": "Dr. Salam Hossain",
+    "authorRole": "Dermatologist",
+    "title": "Dermatologist-Approved Skincare Basics for Humid Climates",
+    "excerpt": "Keep breakouts, dullness, and sun damage in check with a simple three-step routine designed for warm, high-humidity weather.",
+    "content": "In warm and humid weather, heavy creams and aggressive scrubs often clog pores and worsen oiliness. Most people see better results from a simple, consistent routine: a gentle foaming or gel cleanser twice daily, a lightweight non-comedogenic moisturizer, and broad-spectrum SPF 30+ sunscreen every morning—even on cloudy days. If you notice persistent cystic acne, spreading rashes, or sudden pigment changes, consult a dermatologist before experimenting with harsh active ingredients.",
+    "tags": ["Skincare", "Dermatology", "Sun Protection"]
   }
 ]
