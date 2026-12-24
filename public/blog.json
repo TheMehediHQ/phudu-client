@@ -70,5 +70,17 @@
     "excerpt": "Keep breakouts, dullness, and sun damage in check with a simple three-step routine designed for warm, high-humidity weather.",
     "content": "In warm and humid weather, heavy creams and aggressive scrubs often clog pores and worsen oiliness. Most people see better results from a simple, consistent routine: a gentle foaming or gel cleanser twice daily, a lightweight non-comedogenic moisturizer, and broad-spectrum SPF 30+ sunscreen every morning—even on cloudy days. If you notice persistent cystic acne, spreading rashes, or sudden pigment changes, consult a dermatologist before experimenting with harsh active ingredients.",
     "tags": ["Skincare", "Dermatology", "Sun Protection"]
+  },
+  {
+    "id": "balanced-diet-energy",
+    "category": "Nutrition",
+    "date": "2026-11-02",
+    "readTime": "5 min read",
+    "author": "Dr. Ayesha Siddiqua",
+    "authorRole": "Neurologist & Wellness Advisor",
+    "title": "Balanced Eating for Steady Energy: Practical Everyday Meal Tips",
+    "excerpt": "Avoid mid-afternoon crashes by pairing complex carbs, lean proteins, healthy fats, and smart hydration throughout your day.",
+    "content": "Energy swings often come from refined carbs eaten on their own, which spike blood sugar and cause a rapid dip soon after. Build balanced plates using whole grains or lentils, moderate portions of fish, eggs, or poultry, plenty of seasonal vegetables, and a healthy fat source such as nuts or olive oil. Drink water consistently before you feel thirsty, and limit sugary beverages late in the day to protect both concentration and nighttime sleep quality.",
+    "tags": ["Nutrition", "Energy", "Healthy Eating"]
   }
 ]
